@@ -11,11 +11,17 @@
 - Git & GitHub
 
 ## Projects
-- Python Calculator
-- To-Do List Application
-- Password Generator
-- Contact Book System
-- Number Guessing Game
+- basic codes
+- to-Do List Application
+- password Generator
+- contact Book System
+- number Guessing Game
+- quiz_game
+- simple-interest
+- temperature-converter
+- todo-list
+- weather-app
+- 
 
 ## Connect with me
 Email: rakeshkumarrs727@gmail.com
